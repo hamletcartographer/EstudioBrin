@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width,initial-scale=1" />
+<title>Contacto — Estudio Brin</title>
+<meta name="description" content="Contacta con Estudio Brin para diseñar la papelería de tu boda. Trato directo, número limitado de bodas por temporada." />
+<meta property="og:title" content="Contacto — Estudio Brin" />
+<meta property="og:description" content="Contacta con Estudio Brin para diseñar la papelería de tu boda. Trato directo, número limitado de bodas por temporada." />
+<link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+
+<nav class="nav">
+  <div class="nav-inner">
+    <a href="index.html" class="nav-brand">Estudio Brin</a>
+    <div class="nav-links">
+      <a href="index.html" class="nav-link" data-nav-link>Inicio</a><a href="servicios.html" class="nav-link" data-nav-link>Servicios</a><a href="premium.html" class="nav-link" data-nav-link>Premium</a><a href="sobre-mi.html" class="nav-link" data-nav-link>Sobre mí</a><a href="contacto.html" class="nav-link" data-nav-link>Contacto</a>
+    </div>
+    <button class="nav-toggle" aria-label="Abrir menú" data-nav-toggle><span class="eyebrow">Menú</span></button>
+  </div>
+  <div class="nav-mobile" data-nav-mobile>
+    <div class="nav-mobile-inner">
+      <a href="index.html" class="nav-link" data-nav-link>Inicio</a><a href="servicios.html" class="nav-link" data-nav-link>Servicios</a><a href="premium.html" class="nav-link" data-nav-link>Premium</a><a href="sobre-mi.html" class="nav-link" data-nav-link>Sobre mí</a><a href="contacto.html" class="nav-link" data-nav-link>Contacto</a>
+    </div>
+  </div>
+</nav>
+<main>
+
+<section style="padding:4rem 1.5rem 6rem">
+  <div class="container" style="max-width:72rem">
+    <div class="grid" style="grid-template-columns:1fr;gap:4rem">
+      <div class="space-y-8">
+        <span class="eyebrow saffron">Contacto</span>
+        <h1 class="hero-title">Contadme vuestra <span class="saffron">idea</span>.</h1>
+        <p class="text-pretty ink-70" style="line-height:1.7;max-width:48ch">Para asegurar el detalle y la dedicación que cada boda merece, acepto un número limitado de encargos por temporada. Os respondo personalmente en 2-3 días.</p>
+        <div class="space-y-4" style="border-top:1px solid var(--border);padding-top:2rem">
+          <div><span class="eyebrow ink-40">Email</span><a href="mailto:hola@estudiobrin.es" class="mt-2 serif italic" style="display:block;font-size:1.5rem">hola@estudiobrin.es</a></div>
+          <div><span class="eyebrow ink-40">Instagram</span><a href="https://instagram.com" target="_blank" rel="noreferrer" class="mt-2 serif italic" style="display:block;font-size:1.5rem">@estudiobrin</a></div>
+          <div><span class="eyebrow ink-40">Atelier</span><p class="mt-2 serif italic" style="font-size:1.5rem">España</p></div>
+        </div>
+      </div>
+      <div class="card-soft">
+        <div data-contact-ok style="display:none;text-align:center" class="space-y-6">
+          <span class="eyebrow saffron">Recibido</span>
+          <h2 class="serif italic" style="font-size:2rem">Gracias por escribir</h2>
+          <p class="ink-70">Os contesto personalmente en los próximos días.</p>
+        </div>
+        <form data-contact-form>
+          <h2 class="serif italic mb-10" style="font-size:1.75rem">Hablemos de vuestra boda</h2>
+          <div class="field"><label>Vuestros nombres</label><input type="text" name="nombres" required /></div>
+          <div class="field"><label>Email de contacto</label><input type="email" name="email" required /></div>
+          <div class="field"><label>Fecha y lugar de la boda</label><input type="text" name="boda" required /></div>
+          <div class="field"><label>Nº aproximado de invitaciones</label><input type="text" name="cantidad" required /></div>
+          <div class="field"><label>¿Cómo imagináis vuestro día?</label><textarea name="mensaje" rows="4" required placeholder="El lugar, las flores que os gustan, una anécdota…"></textarea></div>
+          <button type="submit" class="btn btn-primary" style="width:100%;justify-content:center;padding:1rem;letter-spacing:.25em;text-transform:uppercase;font-size:11px;font-weight:600">Solicitar entrevista</button>
+        </form>
+      </div>
+    </div>
+  </div>
+  <style>@media(min-width:1024px){.container > .grid{grid-template-columns:1fr 1.1fr!important}}</style>
+</section>
+
+</main>
+
+<footer class="footer">
+  <div class="footer-inner">
+    <a href="index.html" class="nav-brand" style="font-size:1.125rem">Estudio Brin</a>
+    <div class="footer-links">
+      <a href="https://instagram.com" target="_blank" rel="noreferrer">Instagram</a>
+      <a href="https://pinterest.com" target="_blank" rel="noreferrer">Pinterest</a>
+      <a href="contacto.html">Email</a>
+    </div>
+    <p class="eyebrow ink-40">© <span data-year></span> Estudio Brin · Papelería de herencia</p>
+  </div>
+</footer>
+<script src="script.js"></script>
+</body>
+</html>
